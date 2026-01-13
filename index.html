@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdul Lihan & Rifha Fathima | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Audio Player (Optional background music could go here) -->
+
+  <!-- Fixed Header -->
+  <nav class="fixed-header animate-up">
+    <div class="header-names cinzel">Abdul & Rifha</div>
+  </nav>
+
+  <!-- Audio Control -->
+  <div class="music-control" onclick="toggleMusic()">
+    <div id="music-icon">🎵</div>
+  </div>
+  <audio id="bg-music" loop>
+    <source src="audio/wedding_music.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Hero Section (Includes Header visual style) -->
+  <section id="section-hero" class="sticky-card bg-main">
+    <header class="hero-header text-center animate-up">
+      <div class="container">
+        <div class="bismillah cursive">Bismillah-ir-Rahman-ir-Rahim</div>
+        <p class="invitation-text">In the name of Allah, the Most Beneficent, the Most Merciful</p>
+      </div>
+    </header>
+
+    <div class="hero text-center animate-up delay-1">
+      <div class="container">
+        <p class="invitation-text">We cordially invite you to celebrate the wedding of</p>
+        <h1 class="couple-name">
+          Abdul Lihan
+          <span class="cursive">&</span>
+          Rifha Fathima
+        </h1>
+        <div class="date-hero">
+          Sunday, February 15, 2026
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown Section -->
+  <section id="section-timer" class="sticky-card bg-green">
+    <div class="timer-section text-center animate-up delay-2" style="background: transparent;">
+      <div class="container">
+        <h2 class="mb-4 text-gold cinzel">The Big Day Starts In</h2>
+        <div class="timer-grid" id="countdown">
+          <div class="timer-item">
+            <span class="timer-val" id="days">00</span>
+            <span class="timer-label">Days</span>
+          </div>
+          <div class="timer-item">
+            <span class="timer-val" id="hours">00</span>
+            <span class="timer-label">Hours</span>
+          </div>
+          <div class="timer-item">
+            <span class="timer-val" id="minutes">00</span>
+            <span class="timer-label">Minutes</span>
+          </div>
+          <div class="timer-item">
+            <span class="timer-val" id="seconds">00</span>
+            <span class="timer-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Couple Section -->
+  <section id="section-couple" class="sticky-card bg-main">
+    <div class="couple-section" style="padding: 0;">
+      <div class="container">
+        <div class="text-center animate-up delay-3">
+          <h2 class="cinzel" style="color: var(--deep-green);">Happy Couple</h2>
+          <div style="width: 100px; height: 3px; background: var(--primary-gold); margin: 20px auto;"></div>
+        </div>
+
+        <div class="couple-grid">
+          <!-- Groom Card -->
+          <div class="card animate-up delay-3">
+            <span class="role-badge">The Groom</span>
+            <h3 class="person-name cursive">Abdul Lihan</h3>
+            <p class="parents-info">S/o Abdul Nazeer & Vinitha Nazeer</p>
+            <p class="ancestor-info">Grandson of Late AdakaParambil Abdul Kader Haji & Late Valiyara Aboobacker Haji</p>
+            <div class="location-info mt-2">
+              <i style="color:var(--primary-gold)">&#10070;</i> East Fort, Thrissur
+            </div>
+          </div>
+
+          <!-- Bride Card -->
+          <div class="card animate-up delay-4">
+            <span class="role-badge">The Bride</span>
+            <h3 class="person-name cursive">Rifha Fathima</h3>
+            <p class="parents-info">D/o Abdul Rafeeque & Saleena</p>
+            <p class="ancestor-info">Granddaughter of N Abdu Rahiman Haji & Late Chakkarathodi Cheku</p>
+            <div class="location-info mt-2">
+              <i style="color:var(--primary-gold)">&#10070;</i> Noorengal, Melmuri, Malappuram
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Information -->
+  <section id="section-events" class="sticky-card bg-white">
+    <div class="event-section" style="padding: 0;">
+      <div class="container">
+        <div class="text-center mb-4 animate-up delay-3">
+          <h2 class="cinzel" style="color: var(--deep-green);">The Events</h2>
+          <p class="invitation-text mt-2">Join us in our celebration</p>
+        </div>
+
+        <div class="venue-image-container animate-up delay-4">
+          <img src="images/venue.jpg" alt="Noorengal Venue" class="venue-image">
+        </div>
+
+        <div class="event-container animate-up delay-4">
+          <div class="event-details-grid">
+            <!-- Nikah -->
+            <div class="event-block text-center">
+              <h3 class="cursive">Nikah</h3>
+              <div class="time-box">11:30 AM</div>
+              <p class="venue-name">Rozia International Convention Centre</p>
+              <p class="venue-address">Near Calicut International Airport, Kodangad, Kondotty, Malappuram</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Reception -->
+            <div class="event-block text-center">
+              <h3 class="cursive">Reception</h3>
+              <div class="time-box">05:00 PM</div>
+              <p class="venue-name">Rozia International Convention Centre</p>
+              <p class="venue-address">Same Day, Same Venue</p>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 50px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Rozia+International+Convention+Centre,+Kondotty,+Malappuram,+Kerala+673638"
+              target="_blank" class="btn-gold">
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP Section -->
+  <section id="section-rsvp" class="sticky-card bg-main">
+    <div class="couple-section" style="padding: 0; background: transparent; width: 100%;">
+      <div
+        style="position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(253, 251, 247, 0.9); z-index: -1;">
+      </div>
+      <div class="container" style="position: relative; z-index: 2;">
+        <div class="text-center animate-up">
+          <h2 class="cinzel mb-4" style="color: var(--deep-green);">RSVP & Wishes</h2>
+        </div>
+
+        <form class="rsvp-form animate-up delay-2">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" class="form-control" placeholder="Enter your full name">
+          </div>
+          <div class="form-group">
+            <label>Will you be attending?</label>
+            <select class="form-control">
+              <option>Yes, I will be there</option>
+              <option>Sorry, I can't come</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message for the Couple</label>
+            <textarea class="form-control" rows="4" placeholder="Write your best wishes..."></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn-gold" style="width: 100%; cursor: pointer;">Send RSVP</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer-section">
+    <div class="container">
+      <p>We look forward to celebrating with you!</p>
+      <div class="signature">Abdul & Rifha</div>
+    </div>
+  </footer>
+
+  <script>
+    // Set the date we're counting down to
+    // Month is 0-indexed in JS Date? Actually standard date string works better.
+    // Date: Feb 15, 2026 11:30 AM
+    const countDownDate = new Date("Feb 15, 2026 11:30:00").getTime();
+
+    const x = setInterval(function () {
+      const now = new Date().getTime();
+      const distance = countDownDate - now;
+
+      // Time calculations
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      // Output results
+      document.getElementById("days").innerHTML = days < 10 ? '0' + days : days;
+      document.getElementById("hours").innerHTML = hours < 10 ? '0' + hours : hours;
+      document.getElementById("minutes").innerHTML = minutes < 10 ? '0' + minutes : minutes;
+      document.getElementById("seconds").innerHTML = seconds < 10 ? '0' + seconds : seconds;
+
+      // If the count down is over, write some text 
+      if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("countdown").innerHTML = "<div style='grid-column: span 4; font-size: 2rem; color: var(--primary-gold); font-family: \"Great Vibes\"'>The Event Has Started!</div>";
+      }
+    }, 1000);
+
+    // Music Control Logic
+    const music = document.getElementById('bg-music');
+    const musicIcon = document.getElementById('music-icon');
+    const musicBtn = document.querySelector('.music-control');
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (isPlaying) {
+        music.pause();
+        musicIcon.innerHTML = '🎵';
+        musicBtn.classList.remove('music-playing');
+      } else {
+        music.play().catch(error => {
+          console.log("Audio play failed (browser policy):", error);
+          alert("Please interact with the document first or allow audio autoplay.");
+        });
+        musicIcon.innerHTML = '⏸';
+        musicBtn.classList.add('music-playing');
+      }
+      isPlaying = !isPlaying;
+    }
+
+    // Try to auto-play (might be blocked)
+    window.addEventListener('click', function () {
+      if (!isPlaying) {
+        // Optional: Auto start on first click if desired
+        // toggleMusic(); 
+      }
+    }, { once: true });
+  </script>
+</body>
+
+</html>
